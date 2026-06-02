@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCCP</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    .font-heading { font-family: 'Bebas Neue', sans-serif; }
+    .font-body { font-family: 'Source Sans 3', sans-serif; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-up { animation: fadeUp 0.8s ease forwards; }
+    .delay-1 { animation-delay: 0.2s; opacity: 0; }
+    .delay-2 { animation-delay: 0.4s; opacity: 0; }
+    .delay-3 { animation-delay: 0.6s; opacity: 0; }
+    .wheat-pattern { background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 L30 55 M25 15 Q30 10 30 15 M35 15 Q30 10 30 15 M25 25 Q30 20 30 25 M35 25 Q30 20 30 25 M25 35 Q30 30 30 35 M35 35 Q30 30 30 35' stroke='%23ffffff10' fill='none' stroke-width='1'/%3E%3C/svg%3E"); }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body class="h-full bg-black text-white font-body overflow-auto">
+  <div id="app" class="w-full min-h-full"><!-- Nav -->
+   <nav class="fixed top-0 w-full z-50 bg-black/90 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+     <h1 id="nav-title" class="font-heading text-3xl tracking-wider">SCCP</h1>
+     <div class="hidden md:flex gap-8 text-sm font-semibold uppercase tracking-widest"><a href="#sobre" class="hover:text-gray-400 transition">Sobre</a> <a href="#producao" class="hover:text-gray-400 transition">Produção</a> <a href="#sustentabilidade" class="hover:text-gray-400 transition">Sustentabilidade</a> <a href="#contato" class="hover:text-gray-400 transition">Contato</a>
+     </div><button id="mobile-menu-btn" class="md:hidden"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-3 text-sm uppercase tracking-widest"><a href="#sobre" class="hover:text-gray-400">Sobre</a> <a href="#producao" class="hover:text-gray-400">Produção</a> <a href="#sustentabilidade" class="hover:text-gray-400">Sustentabilidade</a> <a href="#contato" class="hover:text-gray-400">Contato</a>
+    </div>
+   </nav><!-- Hero -->
+   <section class="relative h-full min-h-[600px] flex items-center justify-center wheat-pattern pt-20">
+    <div class="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black"></div>
+    <div class="relative text-center px-6 max-w-4xl">
+     <p class="animate-fade-up text-sm uppercase tracking-[0.4em] text-gray-400 mb-4">Trigo • Tradição • Tecnologia</p>
+     <h2 id="hero-heading" class="animate-fade-up delay-1 font-heading text-5xl md:text-8xl leading-tight">Agro Forte, Futuro Sustentável</h2>
+     <p id="hero-subtitle" class="animate-fade-up delay-2 text-lg md:text-xl text-gray-300 mt-6 max-w-2xl mx-auto">Equilíbrio entre produção e meio ambiente</p><a href="#sobre" class="animate-fade-up delay-3 inline-flex items-center gap-2 mt-10 border border-white px-8 py-3 uppercase text-sm tracking-widest hover:bg-white hover:text-black transition"> Explorar <i data-lucide="arrow-down" class="w-4 h-4"></i> </a>
+    </div><!-- Wheat SVG -->
+    <svg class="absolute bottom-0 left-1/2 -translate-x-1/2 w-40 opacity-10" viewbox="0 0 100 200" fill="none" stroke="white" stroke-width="1"><path d="M50 200 L50 40" /> <ellipse cx="50" cy="35" rx="6" ry="15" /><ellipse cx="40" cy="50" rx="5" ry="12" transform="rotate(-20 40 50)" /><ellipse cx="60" cy="50" rx="5" ry="12" transform="rotate(20 60 50)" /> <ellipse cx="42" cy="75" rx="5" ry="12" transform="rotate(-15 42 75)" /><ellipse cx="58" cy="75" rx="5" ry="12" transform="rotate(15 58 75)" />
+    </svg>
+   </section><!-- Sobre -->
+   <section id="sobre" class="py-24 px-6 border-t border-white/10">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+     <div>
+      <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-3">Sobre Nós</p>
+      <h3 class="font-heading text-4xl md:text-5xl mb-6">Produzindo Trigo com Responsabilidade</h3>
+      <p class="text-gray-300 leading-relaxed">A SCCP é referência na produção de trigo de alta qualidade, aliando tecnologia de ponta a práticas sustentáveis. Nosso compromisso é com a terra, com as pessoas e com o futuro da alimentação brasileira.</p>
+     </div>
+     <div class="grid grid-cols-2 gap-4">
+      <div class="bg-white/5 border border-white/10 p-6 text-center">
+       <p class="font-heading text-4xl">12k</p>
+       <p class="text-xs text-gray-400 mt-1 uppercase">Hectares</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-6 text-center">
+       <p class="font-heading text-4xl">98%</p>
+       <p class="text-xs text-gray-400 mt-1 uppercase">Pureza</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-6 text-center">
+       <p class="font-heading text-4xl">15+</p>
+       <p class="text-xs text-gray-400 mt-1 uppercase">Anos</p>
+      </div>
+      <div class="bg-white/5 border border-white/10 p-6 text-center">
+       <p class="font-heading text-4xl">0%</p>
+       <p class="text-xs text-gray-400 mt-1 uppercase">Desmate</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Produção -->
+   <section id="producao" class="py-24 px-6 bg-white text-black border-t border-black/10">
+    <div class="max-w-5xl mx-auto">
+     <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-3">Produção de Trigo</p>
+     <h3 class="font-heading text-4xl md:text-5xl mb-12">Do Plantio à Colheita</h3>
+     <div class="grid md:grid-cols-3 gap-8">
+      <div class="border border-black/10 p-8 hover:bg-black hover:text-white transition-all duration-300 group"><i data-lucide="sprout" class="w-10 h-10 mb-4 text-gray-600 group-hover:text-white"></i>
+       <h4 class="font-heading text-2xl mb-2">Plantio</h4>
+       <p class="text-sm text-gray-600 group-hover:text-gray-300">Sementes selecionadas geneticamente, plantio de precisão com GPS e monitoramento por drones.</p>
+      </div>
+      <div class="border border-black/10 p-8 hover:bg-black hover:text-white transition-all duration-300 group"><i data-lucide="droplets" class="w-10 h-10 mb-4 text-gray-600 group-hover:text-white"></i>
+       <h4 class="font-heading text-2xl mb-2">Manejo</h4>
+       <p class="text-sm text-gray-600 group-hover:text-gray-300">Irrigação inteligente, controle biológico de pragas e rotação de culturas para preservar o solo.</p>
+      </div>
+      <div class="border border-black/10 p-8 hover:bg-black hover:text-white transition-all duration-300 group"><i data-lucide="wheat" class="w-10 h-10 mb-4 text-gray-600 group-hover:text-white"></i>
+       <h4 class="font-heading text-2xl mb-2">Colheita</h4>
+       <p class="text-sm text-gray-600 group-hover:text-gray-300">Colheita mecanizada no ponto ideal de maturação, garantindo máxima qualidade dos grãos.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Sustentabilidade -->
+   <section id="sustentabilidade" class="py-24 px-6 border-t border-white/10">
+    <div class="max-w-5xl mx-auto">
+     <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-3">Sustentabilidade</p>
+     <h3 class="font-heading text-4xl md:text-5xl mb-12">Produzir Sem Destruir</h3>
+     <div class="space-y-6">
+      <div class="flex items-start gap-6 border border-white/10 p-6 hover:border-white/30 transition"><i data-lucide="leaf" class="w-8 h-8 shrink-0 mt-1"></i>
+       <div>
+        <h4 class="font-semibold text-lg mb-1">Plantio Direto</h4>
+        <p class="text-gray-400 text-sm">Preservação da cobertura do solo, reduzindo erosão e mantendo a matéria orgânica natural.</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-6 border border-white/10 p-6 hover:border-white/30 transition"><i data-lucide="recycle" class="w-8 h-8 shrink-0 mt-1"></i>
+       <div>
+        <h4 class="font-semibold text-lg mb-1">Economia Circular</h4>
+        <p class="text-gray-400 text-sm">Resíduos da produção são reaproveitados como biomassa e adubo orgânico.</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-6 border border-white/10 p-6 hover:border-white/30 transition"><i data-lucide="zap" class="w-8 h-8 shrink-0 mt-1"></i>
+       <div>
+        <h4 class="font-semibold text-lg mb-1">Energia Limpa</h4>
+        <p class="text-gray-400 text-sm">100% da operação movida a energia solar e eólica, com meta de carbono zero até 2030.</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contato -->
+   <section id="contato" class="py-24 px-6 bg-white text-black border-t border-black/10">
+    <div class="max-w-3xl mx-auto text-center">
+     <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-3">Contato</p>
+     <h3 class="font-heading text-4xl md:text-5xl mb-8">Fale Conosco</h3>
+     <form id="contact-form" class="grid gap-4 text-left"><input type="text" placeholder="Seu nome" class="border border-black/20 px-4 py-3 bg-transparent focus:outline-none focus:border-black" required> <input type="email" placeholder="Seu e-mail" class="border border-black/20 px-4 py-3 bg-transparent focus:outline-none focus:border-black" required> <textarea placeholder="Sua mensagem" rows="4" class="border border-black/20 px-4 py-3 bg-transparent focus:outline-none focus:border-black resize-none" required></textarea> <button type="submit" class="bg-black text-white py-3 uppercase tracking-widest text-sm font-semibold hover:bg-gray-800 transition">Enviar</button>
+      <p id="form-msg" class="text-center text-sm text-green-700 hidden">Mensagem enviada com sucesso!</p>
+     </form>
+    </div>
+   </section><!-- Footer -->
+   <footer class="py-8 px-6 border-t border-white/10 text-center">
+    <p class="font-heading text-2xl mb-2">SCCP</p>
+    <p class="text-xs text-gray-500">Agro Forte, Futuro Sustentável © 2024</p>
+   </footer>
+  </div>
+  <script>
+    // Mobile menu
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    // Form
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('form-msg').classList.remove('hidden');
+      e.target.reset();
+      setTimeout(() => document.getElementById('form-msg').classList.add('hidden'), 3000);
+    });
+
+    // Element SDK
+    const defaultConfig = {
+      site_title: 'SCCP',
+      hero_heading: 'Agro Forte, Futuro Sustentável',
+      hero_subtitle: 'Equilíbrio entre produção e meio ambiente',
+      background_color: '#000000',
+      surface_color: '#ffffff',
+      text_color: '#ffffff',
+      font_family: 'Bebas Neue',
+      font_size: 16
+    };
+
+    async function onConfigChange(config) {
+      const c = { ...defaultConfig, ...config };
+      document.getElementById('nav-title').textContent = c.site_title;
+      document.getElementById('hero-heading').textContent = c.hero_heading;
+      document.getElementById('hero-subtitle').textContent = c.hero_subtitle;
+
+      document.body.style.backgroundColor = c.background_color;
+      document.body.style.color = c.text_color;
+
+      const headings = document.querySelectorAll('.font-heading');
+      headings.forEach(h => h.style.fontFamily = `${c.font_family}, Bebas Neue, sans-serif`);
+
+      document.body.style.fontSize = `${c.font_size}px`;
+    }
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange,
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ['site_title', config.site_title || defaultConfig.site_title],
+        ['hero_heading', config.hero_heading || defaultConfig.hero_heading],
+        ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle]
+      ])
+    });
+
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a05721822f761fa0',t:'MTc4MDQxMDM2Mw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
